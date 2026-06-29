@@ -1,0 +1,3 @@
+content:
+  - User-defined exceptions
+  - The __str__ method in exceptions
